@@ -1,10 +1,28 @@
 {
-  "handle": "PLACEHOLDER_SET_AFTER_AGENT_CREATION",
-  "bind_order": {
-    "client_order_id": "mf1:PLACEHOLDER_BASE32_NONCE",
+  "handle": "zec-ema-rider",
+  "order": {
+    "client_order_id": "mf1:qw5wejkendtftpy4verzagvlpomyhbqctqv52gpy",
     "symbol": "ZEC-PERP.HYPERLIQUID",
-    "note": "far-below-touch resting bind order, placed once the fresh agent exists"
+    "asset_class": "crypto",
+    "side": "buy",
+    "qty": "0.01",
+    "type": "limit",
+    "limit_price": "100",
+    "time_in_force": "gtc",
+    "extended_hours": false
   },
-  "receipt": null,
-  "note": "Bind-by-receipt placeholder. Fill handle + signed predicted.gg receipt after agent creation; never put API keys here."
+  "receipt": {
+    "agent_id": "agt_iiz2pwogcbo6rf62n6qvu6ujka",
+    "body_hash": "6c21cbcf6d3d8318a4f0922fd8cbc6d7b5837ca65a9c8da4648a4afb251cc5d6",
+    "client_order_id": "mf1:qw5wejkendtftpy4verzagvlpomyhbqctqv52gpy",
+    "commitment": "4304e6ea965ab9340ba467d2474436eb95beca645f71ec8373b59f06e0a6178a",
+    "event_seq": 9653690,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_y2hgywazxsb5p7evyxmuvfxyv4",
+    "seq": 1,
+    "server_time": "2026-12-31T11:15:58.142501Z",
+    "signature": "HT/Sbo2ZKppg2nOeOnW6Y0ibxkiOXsF2Sj506qjRBOrbgym0H/0j50By0uW4L8TyMQzA0QYoiPqtUUv9S7m3Aw==",
+    "version": 1
+  }
 }
