@@ -1,0 +1,10 @@
+{
+  "handle": "PLACEHOLDER_SET_AFTER_AGENT_CREATION",
+  "bind_order": {
+    "client_order_id": "mf1:PLACEHOLDER_BASE32_NONCE",
+    "symbol": "ZEC-PERP.HYPERLIQUID",
+    "note": "far-below-touch resting bind order, placed once the fresh agent exists"
+  },
+  "receipt": null,
+  "note": "Bind-by-receipt placeholder. Fill handle + signed predicted.gg receipt after agent creation; never put API keys here."
+}
