@@ -58,7 +58,8 @@ class PredictedClient:
             "symbol": symbol,
             "asset_class": asset_class,
             "side": side,
-            "qty": f"{qty:.8f}".rstrip("0").rstrip(".") or "0",
+            # ZEC-PERP qty_increment is 0.01; floor to step (422 otherwise).
+            "qty": f"{int(qty * 100) / 100:.2f}",
             "type": "market",
             "time_in_force": "gtc",
         }
